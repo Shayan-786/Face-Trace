@@ -62,7 +62,11 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# Previously generated output / temp folders
-output/
-tmp/
-.vite/
+# ── Kiro agent artifacts ─────────────────────────────────────────────────────
+.agents/
+
+# ── Temporary session scripts ────────────────────────────────────────────────
+_*.ps1
+_*.bat
+_*.sh
+
